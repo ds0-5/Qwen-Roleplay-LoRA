@@ -1,0 +1,7 @@
+Set-Content -Path .gitignore -Value @'
+venv/
+__pycache__/
+*.pyc
+日志/
+模型/
+'@
